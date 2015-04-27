@@ -13,24 +13,24 @@ This contains games I wrote maps for.
 Maps I intend to write:
 
 * 2012 IFComp candidates
-** In a Manor of Speaking
-** Euridyce (?)
-** Changes (?)
-** Spiral (?)
-** Escape from Summerland
-** Lunar Base 1 (?)
-** Murphy's Law (?)
-** Castle Adventure (?)
-** The Island (?)
-** Signos (?)
+ * In a Manor of Speaking
+ * Euridyce (?)
+ * Changes (?)
+ * Spiral (?)
+ * Escape from Summerland
+ * Lunar Base 1 (?)
+ * Murphy's Law (?)
+ * Castle Adventure (?)
+ * The Island (?)
+ * Signos (?)
 * 2010 IFComp candidates
-** Leadlight (?)
-** Rogue of the Multiverse
-** Flight of the Hummingbird
-** Under in Erebus
-** Ninja's Fate
-** R
+ * Leadlight (?)
+ * Rogue of the Multiverse
+ * Flight of the Hummingbird
+ * Under in Erebus
+ * Ninja's Fate
+ * R
 * 2013 IFComp candidates
-** Tex Bonaventure (?)
-** Further
-** Wizard's Apprentice
+ * Tex Bonaventure (?)
+ * Further
+ * Wizard's Apprentice
